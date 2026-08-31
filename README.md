@@ -1,13 +1,14 @@
 # Log Inspector
 
-Log Inspector is a Python utility for inspecting, analyzing, and extracting useful information from application log files.
+A lightweight Python command-line utility for parsing, filtering, and inspecting application log files.
+
+## Status
+
+Early development — core log parsing and filtering features are in progress.
 
 ## Project Structure
 
-```text
-log-inspector/
-├── src/
-├── tests/
-├── docs/
-├── README.md
-└── .gitignore
+log_inspector/
+├── src/      # application source code
+├── tests/    # unit tests
+└── docs/     # documentation
