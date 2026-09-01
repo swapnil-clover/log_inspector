@@ -9,3 +9,6 @@ def is_valid_email(email: str) -> bool:
         return False
 
     return bool(EMAIL_REGEX.match(email.strip()))
+
+def myself():
+    return "This is from om chaudhari"
